@@ -34,6 +34,9 @@
 | SQLD (SQL 개발자) | 2026.06 |
 | ADsP (데이터 분석 준전문가) | 2026.06 |
 
+## 🧩 Algorithm
+[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=kiseon_han77)](https://solved.ac/kiseon_han77)
+
 ## 🔨 Languages & Frameworks & Skills
 #### AI · LLM
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
